@@ -1,3 +1,9 @@
+zorin-icon-themes (4.0.9) noble; urgency=medium
+
+  * Added symbolic link for new Minder app ID
+
+ -- Artyom Zorin <azorin@zoringroup.com>  Sun, 29 Nov 2026 20:28:45 +0000
+
 zorin-icon-themes (4.0.8) noble; urgency=medium
 
   * Added icons for Brave Origin
